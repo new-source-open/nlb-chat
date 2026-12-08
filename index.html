@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>NLB</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='54' font-size='86' text-anchor='middle' dominant-baseline='middle'%3E🍀%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css?v=13">
+  <link rel="stylesheet" href="style.css?v=14">
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
 </head>
@@ -26,7 +26,7 @@
 <div id="auth-screen" class="auth-wrap">
   <div id="auth-card" class="auth-card liquid-glass">
     <div class="app-logo">NLB</div>
-    <p class="app-tagline">Encrypted</p>
+    <p class="app-tagline">Encrypted Real-Time</p>
 
     <div class="auth-tabs">
       <button id="tab-login" class="auth-tab active">SIGN IN</button>
@@ -36,19 +36,19 @@
     <div id="signup-fields" class="hidden">
       <div class="input-group">
         <label>Display Name</label>
-        <input type="text" id="auth-nickname" placeholder="display man">
+        <input type="text" id="auth-nickname" placeholder="Display name">
       </div>
       <div class="input-group">
-        <label>profile pic</label>
+        <label>Emoji</label>
         <div class="emoji-input-container">
-          <input type="text" id="auth-emoji" maxlength="2" value="🕵️‍♂️">
+          <input type="text" id="auth-emoji" maxlength="2" value="🐱‍👤">
         </div>
       </div>
     </div>
 
     <div class="input-group">
       <label>Email Address</label>
-      <input type="email" id="auth-email" placeholder="agent@nlb.dev">
+      <input type="email" id="auth-email" placeholder="email@example.com">
     </div>
 
     <div class="input-group">
@@ -90,7 +90,7 @@
 <div id="privacy-modal" class="dialog-overlay hidden">
   <div class="dialog-box liquid-glass policy-box">
     <h3 style="font-size:19px;">Privacy Policy</h3>
-    <p class="policy-date">Last updated: 6 December 2026</p>
+    <p class="policy-date">NLB ·Last updated: 8 December 2026</p>
 
     <!-- <h4>What we store</h4>
     <p>Your email address, display name, emoji glyph and a unique user ID (UUID). Your password is handled by the sign-in service and is never visible to us. We also store your friend requests and friend list, your chat messages, and call records (who, when, voice or video, and how long).</p>
@@ -180,6 +180,11 @@
           <button id="m-btn-clear-wallpaper" class="settings-btn secondary">Reset</button>
         </div>
       </div>
+    </div>
+    <div class="settings-group">
+      <h4>Liquid Glass</h4>
+      <div class="settings-row"><label>Glass effect (uses GPU)</label><button class="settings-btn" data-lg-toggle>On</button></div>
+      <div class="settings-row"><label>Glass strength</label><input type="range" min="0" max="100" value="55" data-lg-level></div>
     </div>
     <div class="settings-group">
       <h4>Account</h4>
@@ -357,6 +362,7 @@
   </div>
 </div>
 
-<script src="script.js?v=13"></script>
+<script src="script.js?v=14"></script>
+<script src="glass.js?v=1"></script>
 </body>
 </html>
