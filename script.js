@@ -833,11 +833,17 @@ function refreshDesktopListPanel() {
           </div>
         </div>
       </div>
+      <div class="settings-group" style="margin-bottom:12px;">
+        <h4>Liquid Glass</h4>
+        <div class="settings-row"><label>Glass effect (uses GPU)</label><button class="settings-btn" data-lg-toggle>On</button></div>
+        <div class="settings-row"><label>Glass strength</label><input type="range" min="0" max="100" value="55" data-lg-level></div>
+      </div>
       <div class="settings-group">
         <h4>Account</h4>
         <div class="settings-row"><label>Change Password</label><button id="d-btn-change-pw" class="settings-btn">Change</button></div>
         <div class="settings-row"><label>Delete Account</label><button id="d-btn-delete-acc" class="settings-btn danger">Delete</button></div>
       </div>`;
+    if (window.NLBGlass) window.NLBGlass.syncUI();
     bind("d-theme-dark", "click", function() { applyTheme("dark"); refreshDesktopListPanel(); });
     bind("d-theme-light", "click", function() { applyTheme("light"); refreshDesktopListPanel(); });
     bind("d-btn-wallpaper", "click", function() { var w = document.getElementById("d-wallpaper"); if (w) w.click(); });
